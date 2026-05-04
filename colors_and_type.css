@@ -1,0 +1,128 @@
+/* ═══════════════════════════════════════════════════════════
+   TRUE EAST — Design Tokens
+   colors_and_type.css
+   ═══════════════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow:wght@300;400;600;700&display=swap');
+
+/* ── Color Tokens ─────────────────────────────────────────── */
+:root {
+  /* Base */
+  --te-deep-ground:    #1C1C1A;   /* primary dark — near-black with warmth */
+  --te-golden-hour:   #C99A28;   /* primary arc accent — chosen logo colour */
+  --te-ember:         #C4602A;   /* secondary accent */
+  --te-white:         #FFFFFF;
+  --te-cream:         #F5F4F1;   /* warm off-white */
+  --te-canvas:        #EDECEA;   /* design canvas / page background */
+
+  /* Extended palette */
+  --te-new-growth:    #4A7A5C;   /* sage green */
+  --te-deep-forest:   #1A2A1E;   /* forest dark */
+  --te-dawn-sky:      #4A8BAD;   /* sky blue */
+  --te-dusk:          #7A5C8A;   /* muted purple */
+
+  /* Semantic */
+  --te-bg-primary:    var(--te-white);
+  --te-bg-dark:       var(--te-deep-ground);
+  --te-bg-warm:       var(--te-cream);
+  --te-fg-primary:    var(--te-deep-ground);
+  --te-fg-on-dark:    var(--te-white);
+  --te-accent:        var(--te-golden-hour);
+  --te-border:        rgba(28, 28, 26, 0.12);
+  --te-border-light:  rgba(245, 244, 241, 0.18);
+  --te-divider:       rgba(28, 28, 26, 0.10);
+
+  /* ── Typography Tokens ──────────────────────────────────── */
+  --te-font:          'Barlow', sans-serif;
+
+  /* Weights */
+  --te-weight-light:  300;
+  --te-weight-regular: 400;
+  --te-weight-semibold: 600;
+  --te-weight-bold:   700;
+
+  /* Tracking */
+  --te-tracking-tight:  0.04em;
+  --te-tracking-base:   0.08em;
+  --te-tracking-wide:   0.16em;
+  --te-tracking-wider:  0.22em;
+  --te-tracking-widest: 0.30em;
+
+  /* ── Spacing / Radius / Shadow ──────────────────────────── */
+  --te-radius-sm:     2px;
+  --te-radius-md:     4px;
+  --te-radius-lg:     6px;
+
+  --te-shadow-card:   0 2px 16px rgba(0, 0, 0, 0.08);
+  --te-shadow-lift:   0 4px 24px rgba(0, 0, 0, 0.12);
+}
+
+/* ── Semantic Type Styles ─────────────────────────────────── */
+
+/* Wordmark — TRUE */
+.te-wordmark-true {
+  font-family: var(--te-font);
+  font-weight: var(--te-weight-light);
+  font-size: 1rem;
+  letter-spacing: var(--te-tracking-wider);
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+/* Wordmark — EAST */
+.te-wordmark-east {
+  font-family: var(--te-font);
+  font-weight: var(--te-weight-bold);
+  font-size: 1rem;
+  letter-spacing: var(--te-tracking-wider);
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+/* Display heading */
+.te-h1 {
+  font-family: var(--te-font);
+  font-weight: var(--te-weight-bold);
+  font-size: clamp(2rem, 5vw, 4rem);
+  letter-spacing: var(--te-tracking-wide);
+  text-transform: uppercase;
+  line-height: 1.05;
+}
+
+/* Section heading */
+.te-h2 {
+  font-family: var(--te-font);
+  font-weight: var(--te-weight-semibold);
+  font-size: clamp(1.2rem, 3vw, 2rem);
+  letter-spacing: var(--te-tracking-base);
+  line-height: 1.15;
+}
+
+/* Subheading / label */
+.te-label {
+  font-family: var(--te-font);
+  font-weight: var(--te-weight-semibold);
+  font-size: 0.6875rem;     /* 11px */
+  letter-spacing: var(--te-tracking-wider);
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+/* Body */
+.te-body {
+  font-family: var(--te-font);
+  font-weight: var(--te-weight-light);
+  font-size: 1rem;
+  letter-spacing: var(--te-tracking-tight);
+  line-height: 1.6;
+}
+
+/* Caption */
+.te-caption {
+  font-family: var(--te-font);
+  font-weight: var(--te-weight-light);
+  font-size: 0.75rem;
+  letter-spacing: var(--te-tracking-base);
+  line-height: 1.5;
+  opacity: 0.5;
+}
